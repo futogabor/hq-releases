@@ -5,6 +5,19 @@
     <description>New versions of HQ.</description>
     <language>en</language>
     <item>
+      <title>HQ 0.17.2</title>
+      <pubDate>Wed, 09 Dec 2026 17:16:25 GMT</pubDate>
+      <sparkle:version>24</sparkle:version>
+      <sparkle:shortVersionString>0.17.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>Fixed</h3>
+<ul>
+<li>Finder&#x27;s <code>.DS_Store</code> files in the registry no longer count as changes made outside HQ, and accepting outside changes never commits them.</li>
+<li>When another copy of HQ is set to open at login, turning on Open HQ at login says how to remove it and opens Login Items, instead of &quot;Operation not permitted&quot;.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/futogabor/hq-releases/releases/download/v0.17.2/HQ-0.17.2.zip" type="application/octet-stream" sparkle:edSignature="vnemS0JOJoBaEvR/2B2a1CBMLuZ8ljIVEwWJyiQiTsx2jEycZi/ILQZ2/uTfm2QFeJqFQrgZyyoCLW1UMqN/CQ==" length="22236269"/>
+    </item>
+    <item>
       <title>HQ 0.17.1</title>
       <pubDate>Wed, 09 Dec 2026 16:13:24 GMT</pubDate>
       <sparkle:version>23</sparkle:version>
