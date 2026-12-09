@@ -5,6 +5,18 @@
     <description>New versions of HQ.</description>
     <language>en</language>
     <item>
+      <title>HQ 0.17.1</title>
+      <pubDate>Wed, 09 Dec 2026 16:13:24 GMT</pubDate>
+      <sparkle:version>23</sparkle:version>
+      <sparkle:shortVersionString>0.17.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>Fixed</h3>
+<ul>
+<li>The open HQ app picks up results from command-line and scheduled refreshes within seconds.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/futogabor/hq-releases/releases/download/v0.17.1/HQ-0.17.1.zip" type="application/octet-stream" sparkle:edSignature="/Kssw+csIX1Vq7XKCgOCt79etshM1WF8ynIVf3cj96wKOWq8waWPDCMOuxIfSfoc+Bzm2LohLXmhUKSXE3dqBQ==" length="22236236"/>
+    </item>
+    <item>
       <title>HQ 0.17.0</title>
       <pubDate>Sat, 28 Nov 2026 08:55:21 GMT</pubDate>
       <sparkle:version>22</sparkle:version>

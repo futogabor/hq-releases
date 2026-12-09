@@ -63,7 +63,7 @@
           </span>
         </button>
 
-        <a class="btn btn-primary" data-download-link href="https://github.com/futogabor/hq-releases/releases/download/v0.17.0/HQ-0.17.0.zip">
+        <a class="btn btn-primary" data-download-link href="https://github.com/futogabor/hq-releases/releases/download/v0.17.1/HQ-0.17.1.zip">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
             <polyline points="7 10 12 15 17 10"/>
@@ -82,7 +82,7 @@
         <div class="hero-badge">
           <img class="hero-badge-icon theme-only-light" src="assets/icon-light.png" width="20" height="20" alt="">
           <img class="hero-badge-icon theme-only-dark" src="assets/icon-dark.png" width="20" height="20" alt="">
-          <span id="hero-release-badge">v0.17.0 · macOS 15+ · Apple Silicon · 21.2 MB</span>
+          <span id="hero-release-badge">v0.17.1 · macOS 15+ · Apple Silicon · 21.2 MB</span>
         </div>
 
         <h1>Track the software projects, accounts, and AI agents on your Mac.</h1>
@@ -92,13 +92,13 @@
         </p>
 
         <div class="hero-cta">
-          <a class="btn btn-primary btn-lg" data-download-link href="https://github.com/futogabor/hq-releases/releases/download/v0.17.0/HQ-0.17.0.zip">
+          <a class="btn btn-primary btn-lg" data-download-link href="https://github.com/futogabor/hq-releases/releases/download/v0.17.1/HQ-0.17.1.zip">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
               <polyline points="7 10 12 15 17 10"/>
               <line x1="12" y1="15" x2="12" y2="3"/>
             </svg>
-            Download HQ <span data-release-version>v0.17.0</span>
+            Download HQ <span data-release-version>v0.17.1</span>
           </a>
           <a class="btn btn-secondary btn-lg" href="#install">Install &amp; Release Notes</a>
         </div>
@@ -687,18 +687,18 @@
           <div class="install-box">
             <h3>Install</h3>
             <ol class="install-steps">
-              <li><strong>Download</strong> the latest <code data-release-title>HQ 0.17.0</code> zip archive below.</li>
+              <li><strong>Download</strong> the latest <code data-release-title>HQ 0.17.1</code> zip archive below.</li>
               <li><strong>Open the zip</strong> to unpack <code>HQ.app</code> and move it to your <strong>Applications</strong> folder.</li>
               <li><strong>Open HQ</strong> and walk through the 5-step Setup Guide.</li>
             </ol>
             <div style="display:flex; flex-wrap:wrap; gap:10px; margin-bottom:16px;">
-              <a class="btn btn-primary btn-lg" data-download-link href="https://github.com/futogabor/hq-releases/releases/download/v0.17.0/HQ-0.17.0.zip">
+              <a class="btn btn-primary btn-lg" data-download-link href="https://github.com/futogabor/hq-releases/releases/download/v0.17.1/HQ-0.17.1.zip">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
                   <polyline points="7 10 12 15 17 10"/>
                   <line x1="12" y1="15" x2="12" y2="3"/>
                 </svg>
-                Download <span data-release-title>HQ 0.17.0</span> (.zip)
+                Download <span data-release-title>HQ 0.17.1</span> (.zip)
               </a>
               <a class="btn btn-secondary btn-lg" href="https://github.com/futogabor/hq-releases/releases/latest">View on GitHub</a>
             </div>
@@ -709,21 +709,13 @@
 
           <div class="release-notes-box">
             <div class="release-notes-head">
-              <h3>Latest release: <span data-release-title>HQ 0.17.0</span></h3>
-              <span id="release-notes-meta" class="release-notes-meta">Nov 28, 2026 · 21.2 MB · macOS 15+</span>
+              <h3>Latest release: <span data-release-title>HQ 0.17.1</span></h3>
+              <span id="release-notes-meta" class="release-notes-meta">Dec 9, 2026 · 21.2 MB · macOS 15+</span>
             </div>
             <div id="release-notes-body" class="release-notes-body">
-              <h3>Added</h3>
-              <ul>
-                <li><code>triage</code> MCP tool (included in both Core (9) and All (29) profiles) and <code>hq today</code> command: a single-call daily briefing of alert counts, prioritized do-first rows, multi-account CLI status and switch/isolation recipes, disk headroom and safe rebuildables, at-risk work, upcoming renewals, and active project momentum.</li>
-                <li>Credential-free multi-account resource memory (<code>AccountMemory</code>) remembered across refreshes so HQ still knows which account owns a project after switching CLIs, plus multi-account checks for Vercel teams, Google Cloud named configurations, AWS named profiles, DigitalOcean auth contexts, folder-scoped Firebase logins (<code>firebase login:use</code>), and <code>~/.ssh/config</code> host aliases.</li>
-                <li>Named <code>profile</code> support on project service links (<code>link_account</code>), <code>mise.toml</code> / <code>.mise.toml</code> project-auth hints, <code>gcloud</code> and AWS (<code>sam</code>/<code>cdk</code>/<code>serverless</code>/<code>sls</code>) deploy-hook coverage with inline override detection, and staged count plus bounded non-secret changed-file samples in git scans and project briefs.</li>
-              </ul>
               <h3>Fixed</h3>
               <ul>
-                <li>Prevented HQ from marking regenerable folders (such as <code>build/</code>) as trashable when they contain git worktrees or checkouts, and stopped double-counting nested worktrees in <code>regenerableBytes</code>.</li>
-                <li>Collapsed multi-account global CLI login mismatches into one provider-level alert (with switch and per-repo isolation recipes) so they no longer flood Alerts or hide per-project risks in <code>doFirst</code>, while keeping <code>preflight</code> and <code>hq guard</code> strict before every push or deploy.</li>
-                <li>Excluded HQ's own local registry folder from raw at-risk/unregistered alerts, stopped treating paused projects with only a Supabase config and no live URL/web host as publicly deployed, used per-repo <code>GH_CONFIG_DIR</code> for Dependabot/visibility checks, and added advisory IDs, summaries, and major-version upgrade warnings to vulnerability alerts.</li>
+                <li>The open HQ app picks up results from command-line and scheduled refreshes within seconds.</li>
               </ul>
             </div>
             <div class="release-notes-foot">
@@ -810,7 +802,7 @@
       </div>
 
       <nav class="footer-links" aria-label="Footer">
-        <a data-download-link href="https://github.com/futogabor/hq-releases/releases/download/v0.17.0/HQ-0.17.0.zip">Download latest</a>
+        <a data-download-link href="https://github.com/futogabor/hq-releases/releases/download/v0.17.1/HQ-0.17.1.zip">Download latest</a>
         <a href="https://github.com/futogabor/hq-releases/releases">Releases</a>
         <a href="https://github.com/futogabor/hq-releases/issues">Feedback &amp; Issues</a>
         <a href="https://buymeacoffee.com/gaborfuto" rel="noopener">Buy Me a Coffee</a>
