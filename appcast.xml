@@ -5,6 +5,28 @@
     <description>New versions of HQ.</description>
     <language>en</language>
     <item>
+      <title>HQ 0.18.0</title>
+      <pubDate>Thu, 10 Dec 2026 14:55:41 GMT</pubDate>
+      <sparkle:version>25</sparkle:version>
+      <sparkle:shortVersionString>0.18.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>Added</h3>
+<ul>
+<li>Copyable standing instructions for connected AI agents in <strong>Agents &gt; Connect</strong> and <code>docs/AGENT-INSTRUCTIONS.md</code> (plus updated <code>hq-mcp</code> server instructions and <code>AGENTS.md</code> release rules) so any connected agent respects HQ&#x27;s preflight verdicts, keeps every tracked project updated with session handoffs, next steps, notes and proposed metadata, and keeps public download pages and release notes in sync when cutting releases.</li>
+<li>Split master-detail triage inspector and inline category filter pills in <strong>Inbox</strong>, with severity-tiered Priority sections (Security &amp; Blockers, Expiring Soon, and collapsible Git Hygiene with one-click 7-day batch snooze).</li>
+<li>Inline filter strip and structured scannable rows in <strong>Projects</strong>, showing live preflight verdicts, readable git status, plain-English top findings, and last agent handoffs in the quick inspector.</li>
+<li>Active CLI mismatch banner, switch-command copy buttons, and clickable linked-project pills in <strong>Accounts &gt; CLI Logins</strong> and <strong>Today &gt; Active CLI context</strong>.</li>
+<li>Official Helios Query brand header and compact disk-headroom quick pill in the sidebar, plus native macOS 26 Liquid Glass styling on floating tab bars and the Command Palette and destination tooltips on Back and Forward buttons.</li>
+</ul>
+<h3>Changed</h3>
+<ul>
+<li>Redesigned <strong>Today</strong> around an above-the-fold Workstation Flight Control layout: collapsible setup banner once mostly complete, a 4-card semantic Workstation Pulse strip, an <strong>Act now</strong> queue with inline agent-approval actions, <strong>Continue working</strong> cards with latest AI handoff snippets, a vertical <strong>Active CLI context</strong> switchboard, and a Quick Storage Win card.</li>
+<li>Streamlined the Project Workspace (<strong>Flight Check &amp; Handoff</strong>, <strong>Accounts &amp; Infra</strong>, <strong>Notes &amp; Brief</strong>) with a compact Guard Mode toggle in the preflight header, promoted Agent Sessions, and deduplicated uncommitted-file reminders.</li>
+<li>Simplified <strong>Agents &gt; Connect</strong> by folding manual multi-client setup behind a disclosure and upgrading <strong>Agents &gt; Changes</strong> with clearer client pills and approval buttons; added inline fix-copy buttons and preflight dots to the Menu Bar panel.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/futogabor/hq-releases/releases/download/v0.18.0/HQ-0.18.0.zip" type="application/octet-stream" sparkle:edSignature="4M13ZEDLYNBU3tDLOOjEr7UXDKWDynP4Ed1DNK7cZTQ4cjTJtRNApDXNoEXfT3QBUEyrdDiuDIhL7ZfmfO3RCg==" length="22432463"/>
+    </item>
+    <item>
       <title>HQ 0.17.2</title>
       <pubDate>Wed, 09 Dec 2026 17:16:25 GMT</pubDate>
       <sparkle:version>24</sparkle:version>
