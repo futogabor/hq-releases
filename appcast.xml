@@ -5,6 +5,18 @@
     <description>New versions of HQ.</description>
     <language>en</language>
     <item>
+      <title>HQ 0.19.0</title>
+      <pubDate>Thu, 10 Dec 2026 15:55:42 GMT</pubDate>
+      <sparkle:version>26</sparkle:version>
+      <sparkle:shortVersionString>0.19.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>Changed</h3>
+<ul>
+<li>Adopted Apple Finder-style subtle see-through window translucency (<code>.containerBackground(.thinMaterial, for: .window)</code>), a floating rounded Liquid Glass sidebar wrapping behind the titlebar, translucent frosted cards and lists with specular hairline borders, and soft top scroll-edge glass dissolves under the toolbar (while keeping Reduce Transparency support and Space Map unchanged).</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/futogabor/hq-releases/releases/download/v0.19.0/HQ-0.19.0.zip" type="application/octet-stream" sparkle:edSignature="N7vA7m+TCvkdF3ulXn7IQgfsmGlJqkKq330pOrfexh8MRLU+fis+8ahTb8ev6DPRnL/G8m+lvvsjPkkv6mSQCQ==" length="22483084"/>
+    </item>
+    <item>
       <title>HQ 0.18.0</title>
       <pubDate>Thu, 10 Dec 2026 14:55:41 GMT</pubDate>
       <sparkle:version>25</sparkle:version>
