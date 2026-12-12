@@ -5,6 +5,32 @@
     <description>New versions of HQ.</description>
     <language>en</language>
     <item>
+      <title>HQ 0.20.0</title>
+      <pubDate>Sat, 12 Dec 2026 12:28:09 GMT</pubDate>
+      <sparkle:version>27</sparkle:version>
+      <sparkle:shortVersionString>0.20.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>Fixed</h3>
+<ul>
+<li>Cleanup and Space Map recheck Git at confirmation and refuse folders with tracked files, nested repositories or incomplete checks.</li>
+<li>Dependency checks keep dated findings when a project, lockfile or advisory source becomes unavailable.</li>
+<li>Projects, Inbox, preflight and the shipped-only query use the same dependency classification and separate development-only severity from runtime severity.</li>
+<li>Runtime libraries such as nanoid stay visible even when build tools also use them.</li>
+<li>Git risk includes untracked branches with commits missing from every known remote branch.</li>
+<li>Today and Projects count the current branch’s unpushed work once.</li>
+<li>Push checks use the selected remote’s push URLs and login, including repositories that fetch over HTTPS and push over SSH.</li>
+<li>A failed GitHub permission check asks you to retry instead of suggesting an account switch.</li>
+<li>GitHub checks and pull requests use each repository’s own login and retain earlier results if access fails.</li>
+<li>Wrangler checks use the selected environment’s account and warn when another environment’s account is unreachable.</li>
+<li>Static sites can show Vercel and Netlify links without a package manifest.</li>
+<li>CI deployment detection ignores comments, printed examples and login or setup steps.</li>
+<li>Support checks include every distinct runtime version pinned in a project.</li>
+<li>Overlapping scan roots no longer duplicate the same project.</li>
+<li>Snoozing Git hygiene leaves low disk space and other unrelated alerts visible.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/futogabor/hq-releases/releases/download/v0.20.0/HQ-0.20.0.zip" type="application/octet-stream" sparkle:edSignature="qfJay4fNcIODQANOu5t3JC3s3yC0bx27qdvqucmHygtTG7RmvXwYlUt0x2re+JkwJfrvIskWtrTxAFZ4QWrHDQ==" length="22607436"/>
+    </item>
+    <item>
       <title>HQ 0.19.0</title>
       <pubDate>Thu, 10 Dec 2026 15:55:42 GMT</pubDate>
       <sparkle:version>26</sparkle:version>

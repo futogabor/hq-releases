@@ -3,7 +3,7 @@
 Track the software projects, accounts, and AI agents on your Mac.
 
 - **[Overview & Download Page](https://futogabor.github.io/hq-releases/)** — screenshots, what HQ checks, privacy rules, and direct download
-- **[Download Latest (`HQ-0.19.0.zip`)](https://github.com/futogabor/hq-releases/releases/latest)** — Apple Silicon (M1+), macOS 15+, signed and notarized
+- **[Download Latest (`HQ-0.20.0.zip`)](https://github.com/futogabor/hq-releases/releases/download/v0.20.0/HQ-0.20.0.zip)** — Build 27, 21.6 MB, Apple Silicon (M1+), macOS 15+, signed and notarized
 - **[All Releases](https://github.com/futogabor/hq-releases/releases)** | **[Report an Issue](https://github.com/futogabor/hq-releases/issues)** | **[Buy Me a Coffee](https://buymeacoffee.com/gaborfuto)**
 
 <p align="center">
@@ -15,6 +15,10 @@ Track the software projects, accounts, and AI agents on your Mac.
     </picture>
   </a>
 </p>
+
+## [HQ 0.20.0](https://github.com/futogabor/hq-releases/releases/tag/v0.20.0) · December 12, 2026
+
+HQ rechecks Git before cleanup, keeps earlier findings when dependency checks fail, and checks the selected Git push destination and Wrangler environment. The Inbox now shows low disk space separately from Git work.
 
 ## What HQ does
 

@@ -386,6 +386,7 @@
       const version =
         item.getElementsByTagName('sparkle:shortVersionString')[0]?.textContent?.trim() ||
         item.querySelector('title')?.textContent?.replace(/^HQ\s+/i, '').trim();
+      const buildNumber = item.getElementsByTagName('sparkle:version')[0]?.textContent?.trim();
       const minOS = item.getElementsByTagName('sparkle:minimumSystemVersion')[0]?.textContent?.trim() || '15.0';
       const pubDate = item.querySelector('pubDate')?.textContent?.trim() || '';
       const enclosure = item.querySelector('enclosure');
@@ -426,7 +427,7 @@
 
       const notesMeta = document.getElementById('release-notes-meta');
       if (notesMeta) {
-        const parts = [formatDate(pubDate), sizeText, `macOS ${minOS.replace(/\.0$/, '')}+`].filter(Boolean);
+        const parts = [formatDate(pubDate), buildNumber ? `Build ${buildNumber}` : null, sizeText, `macOS ${minOS.replace(/\.0$/, '')}+`].filter(Boolean);
         if (parts.length > 0) notesMeta.textContent = parts.join(' · ');
       }
 
