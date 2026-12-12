@@ -5,6 +5,22 @@
     <description>New versions of HQ.</description>
     <language>en</language>
     <item>
+      <title>HQ 0.22.0</title>
+      <pubDate>Sat, 12 Dec 2026 22:47:38 GMT</pubDate>
+      <sparkle:version>29</sparkle:version>
+      <sparkle:shortVersionString>0.22.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>Fixed</h3>
+<ul>
+<li>Today keeps scrolling content clear of the window title, uses lighter cards and gives every chart label room.</li>
+<li>Projects and Accounts show whether a login blocks a push or a deploy, which projects are affected and what to check first.</li>
+<li>HQ separates incomplete resource lists from access failures and no longer infers Worker ownership from a Cloudflare Pages list.</li>
+<li>A named GitHub login needs a permissions check before HQ reports write access, even when its name matches the repository owner.</li>
+<li>The CLI and MCP show project logins separately from Mac defaults. Missing folders no longer count as account mismatches.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/futogabor/hq-releases/releases/download/v0.22.0/HQ-0.22.0.zip" type="application/octet-stream" sparkle:edSignature="LCPpHZSQg0q15xqMTHyPiyjyDS74Ja8Dlazav+zV1JDcw0Svj0ObnICukYSa3tP4kjfWkRP0H/mrj+jl+lQXBg==" length="22781539"/>
+    </item>
+    <item>
       <title>HQ 0.21.0</title>
       <pubDate>Sat, 12 Dec 2026 16:58:18 GMT</pubDate>
       <sparkle:version>28</sparkle:version>

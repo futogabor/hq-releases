@@ -3,7 +3,7 @@
 Track the software projects, accounts, and AI agents on your Mac.
 
 - **[Overview & Download Page](https://futogabor.github.io/hq-releases/)** — screenshots, what HQ checks, privacy rules, and direct download
-- **[Download Latest (`HQ-0.21.0.zip`)](https://github.com/futogabor/hq-releases/releases/download/v0.21.0/HQ-0.21.0.zip)** — Build 28, 21.7 MB, Apple Silicon (M1+), macOS 15+, signed and notarized
+- **[Download Latest (`HQ-0.22.0.zip`)](https://github.com/futogabor/hq-releases/releases/download/v0.22.0/HQ-0.22.0.zip)** — Build 29, 21.7 MB, Apple Silicon (M1+), macOS 15+, signed and notarized
 - **[All Releases](https://github.com/futogabor/hq-releases/releases)** | **[Report an Issue](https://github.com/futogabor/hq-releases/issues)** | **[Buy Me a Coffee](https://buymeacoffee.com/gaborfuto)**
 
 <p align="center">
@@ -16,9 +16,15 @@ Track the software projects, accounts, and AI agents on your Mac.
   </a>
 </p>
 
-## [HQ 0.21.0](https://github.com/futogabor/hq-releases/releases/tag/v0.21.0) · December 12, 2026
+## [HQ 0.22.0](https://github.com/futogabor/hq-releases/releases/tag/v0.22.0) · December 12, 2026
 
-HQ checks the Wrangler login for each deploy folder, including profiles inherited from a parent directory. Refresh a project to check its login again. GitHub checks also use a repository’s own gh configuration when the global account is signed out.
+### Fixed
+
+- Today keeps scrolling content clear of the window title, uses lighter cards and gives every chart label room.
+- Projects and Accounts show whether a login blocks a push or a deploy, which projects are affected and what to check first.
+- HQ separates incomplete resource lists from access failures and no longer infers Worker ownership from a Cloudflare Pages list.
+- A named GitHub login needs a permissions check before HQ reports write access, even when its name matches the repository owner.
+- The CLI and MCP show project logins separately from Mac defaults. Missing folders no longer count as account mismatches.
 
 ## What HQ does
 
