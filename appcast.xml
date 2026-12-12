@@ -5,6 +5,19 @@
     <description>New versions of HQ.</description>
     <language>en</language>
     <item>
+      <title>HQ 0.21.0</title>
+      <pubDate>Sat, 12 Dec 2026 16:58:18 GMT</pubDate>
+      <sparkle:version>28</sparkle:version>
+      <sparkle:shortVersionString>0.21.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>Fixed</h3>
+<ul>
+<li>Cloudflare checks use the Wrangler login for each deploy folder, including profiles inherited from a parent directory. Refreshing a project checks its login again.</li>
+<li>GitHub checks respect a repository’s own gh configuration even when the global account is signed out or HQ knows the project only by its folder.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/futogabor/hq-releases/releases/download/v0.21.0/HQ-0.21.0.zip" type="application/octet-stream" sparkle:edSignature="EboSQG223405Y+aomUHcMprMg7PkXrgII86vXVba6xGoZFrOnv2IXGHdew1RuP2IhwDv8IkVmECeWWS7vEXPDA==" length="22711697"/>
+    </item>
+    <item>
       <title>HQ 0.20.0</title>
       <pubDate>Sat, 12 Dec 2026 12:28:09 GMT</pubDate>
       <sparkle:version>27</sparkle:version>
