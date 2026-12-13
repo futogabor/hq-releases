@@ -5,6 +5,18 @@
     <description>New versions of HQ.</description>
     <language>en</language>
     <item>
+      <title>HQ 0.22.1</title>
+      <pubDate>Sun, 13 Dec 2026 03:49:27 GMT</pubDate>
+      <sparkle:version>30</sparkle:version>
+      <sparkle:shortVersionString>0.22.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>Fixed</h3>
+<ul>
+<li>Today restores translucent panels and Liquid Glass tiles. Native Mac scrolling keeps the cards together, and hovering highlights a row without rebuilding its contents.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/futogabor/hq-releases/releases/download/v0.22.1/HQ-0.22.1.zip" type="application/octet-stream" sparkle:edSignature="zW+UbfvKG2tgbkGIj0JXfniuqESDITlp2Gd2ptI2phS4uTJVS09W7QAYhEJ0KHUwHwFpic+93nRRAxHVpVJtDg==" length="22780947"/>
+    </item>
+    <item>
       <title>HQ 0.22.0</title>
       <pubDate>Sat, 12 Dec 2026 22:47:38 GMT</pubDate>
       <sparkle:version>29</sparkle:version>

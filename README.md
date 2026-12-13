@@ -3,7 +3,7 @@
 Track the software projects, accounts, and AI agents on your Mac.
 
 - **[Overview & Download Page](https://futogabor.github.io/hq-releases/)** — screenshots, what HQ checks, privacy rules, and direct download
-- **[Download Latest (`HQ-0.22.0.zip`)](https://github.com/futogabor/hq-releases/releases/download/v0.22.0/HQ-0.22.0.zip)** — Build 29, 21.7 MB, Apple Silicon (M1+), macOS 15+, signed and notarized
+- **[Download Latest (`HQ-0.22.1.zip`)](https://github.com/futogabor/hq-releases/releases/download/v0.22.1/HQ-0.22.1.zip)** — Build 30, 21.7 MB, Apple Silicon (M1+), macOS 15+, signed and notarized
 - **[All Releases](https://github.com/futogabor/hq-releases/releases)** | **[Report an Issue](https://github.com/futogabor/hq-releases/issues)** | **[Buy Me a Coffee](https://buymeacoffee.com/gaborfuto)**
 
 <p align="center">
@@ -16,15 +16,11 @@ Track the software projects, accounts, and AI agents on your Mac.
   </a>
 </p>
 
-## [HQ 0.22.0](https://github.com/futogabor/hq-releases/releases/tag/v0.22.0) · December 12, 2026
+## [HQ 0.22.1](https://github.com/futogabor/hq-releases/releases/tag/v0.22.1) · December 13, 2026
 
 ### Fixed
 
-- Today keeps scrolling content clear of the window title, uses lighter cards and gives every chart label room.
-- Projects and Accounts show whether a login blocks a push or a deploy, which projects are affected and what to check first.
-- HQ separates incomplete resource lists from access failures and no longer infers Worker ownership from a Cloudflare Pages list.
-- A named GitHub login needs a permissions check before HQ reports write access, even when its name matches the repository owner.
-- The CLI and MCP show project logins separately from Mac defaults. Missing folders no longer count as account mismatches.
+- Today restores translucent panels and Liquid Glass tiles. Native Mac scrolling keeps the cards together, and hovering highlights a row without rebuilding its contents.
 
 ## What HQ does
 
