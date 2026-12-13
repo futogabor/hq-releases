@@ -5,6 +5,18 @@
     <description>New versions of HQ.</description>
     <language>en</language>
     <item>
+      <title>HQ 0.22.2</title>
+      <pubDate>Sun, 13 Dec 2026 04:15:37 GMT</pubDate>
+      <sparkle:version>31</sparkle:version>
+      <sparkle:shortVersionString>0.22.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>Fixed</h3>
+<ul>
+<li>Today&#x27;s four summary tiles show their numbers again instead of a blurred block, and every Today card now sits on native Liquid Glass.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/futogabor/hq-releases/releases/download/v0.22.2/HQ-0.22.2.zip" type="application/octet-stream" sparkle:edSignature="Lvf++iGa2b8cYirzarNC5b6eGqyA8WDr9Y2e4HFA23SFCUBMDXuSN9oknIPlSiVgSHtDL+H1oQ7u+jxMId6SCA==" length="22780028"/>
+    </item>
+    <item>
       <title>HQ 0.22.1</title>
       <pubDate>Sun, 13 Dec 2026 03:49:27 GMT</pubDate>
       <sparkle:version>30</sparkle:version>

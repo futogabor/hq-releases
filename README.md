@@ -3,7 +3,7 @@
 Track the software projects, accounts, and AI agents on your Mac.
 
 - **[Overview & Download Page](https://futogabor.github.io/hq-releases/)** — screenshots, what HQ checks, privacy rules, and direct download
-- **[Download Latest (`HQ-0.22.1.zip`)](https://github.com/futogabor/hq-releases/releases/download/v0.22.1/HQ-0.22.1.zip)** — Build 30, 21.7 MB, Apple Silicon (M1+), macOS 15+, signed and notarized
+- **[Download Latest (`HQ-0.22.2.zip`)](https://github.com/futogabor/hq-releases/releases/download/v0.22.2/HQ-0.22.2.zip)** — Build 31, 21.7 MB, Apple Silicon (M1+), macOS 15+, signed and notarized
 - **[All Releases](https://github.com/futogabor/hq-releases/releases)** | **[Report an Issue](https://github.com/futogabor/hq-releases/issues)** | **[Buy Me a Coffee](https://buymeacoffee.com/gaborfuto)**
 
 <p align="center">
@@ -16,11 +16,11 @@ Track the software projects, accounts, and AI agents on your Mac.
   </a>
 </p>
 
-## [HQ 0.22.1](https://github.com/futogabor/hq-releases/releases/tag/v0.22.1) · December 13, 2026
+## [HQ 0.22.2](https://github.com/futogabor/hq-releases/releases/tag/v0.22.2) · December 13, 2026
 
 ### Fixed
 
-- Today restores translucent panels and Liquid Glass tiles. Native Mac scrolling keeps the cards together, and hovering highlights a row without rebuilding its contents.
+- Today's four summary tiles show their numbers again instead of a blurred block, and every Today card now sits on native Liquid Glass.
 
 ## What HQ does
 
