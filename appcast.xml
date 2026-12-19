@@ -5,6 +5,21 @@
     <description>New versions of HQ.</description>
     <language>en</language>
     <item>
+      <title>HQ 0.23.0</title>
+      <pubDate>Sat, 19 Dec 2026 22:37:52 GMT</pubDate>
+      <sparkle:version>32</sparkle:version>
+      <sparkle:shortVersionString>0.23.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>Fixed</h3>
+<ul>
+<li>A wrong Cloudflare account now comes with a fix that works: the Wrangler profile that reaches the account, with <code>wrangler auth activate</code> to bind the folder to it (or <code>--profile &lt;name&gt;</code> for a single deploy), instead of <code>wrangler auth list</code>. When no profile on the Mac reaches it, HQ says so and how to sign one in.</li>
+<li>The deploy guard lets <code>wrangler deploy --profile &lt;name&gt;</code> through when HQ has checked that the profile reaches the project&#x27;s account.</li>
+<li>HQ checks every Wrangler profile in its own folder, including profiles no project uses, and notes a profile still bound to a folder that no longer exists.</li>
+<li>Agent instructions stop only what preflight lists in blockedActions, so a deploy-only problem such as a wrong Cloudflare account no longer stops agents from pushing.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/futogabor/hq-releases/releases/download/v0.23.0/HQ-0.23.0.zip" type="application/octet-stream" sparkle:edSignature="PS928sfpeKwxgRVN7JAcazL/wPcOclMqgArJjmUicfmKTH9kpYk+kqWW+yx4QiRpCYFHZWhtiEt5THni0CYJDw==" length="22858827"/>
+    </item>
+    <item>
       <title>HQ 0.22.2</title>
       <pubDate>Sun, 13 Dec 2026 04:15:37 GMT</pubDate>
       <sparkle:version>31</sparkle:version>

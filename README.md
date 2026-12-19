@@ -3,7 +3,7 @@
 Track the software projects, accounts, and AI agents on your Mac.
 
 - **[Overview & Download Page](https://futogabor.github.io/hq-releases/)** — screenshots, what HQ checks, privacy rules, and direct download
-- **[Download Latest (`HQ-0.22.2.zip`)](https://github.com/futogabor/hq-releases/releases/download/v0.22.2/HQ-0.22.2.zip)** — Build 31, 21.7 MB, Apple Silicon (M1+), macOS 15+, signed and notarized
+- **[Download Latest (`HQ-0.23.0.zip`)](https://github.com/futogabor/hq-releases/releases/download/v0.23.0/HQ-0.23.0.zip)** — Build 32, 21.8 MB, Apple Silicon (M1+), macOS 15+, signed and notarized
 - **[All Releases](https://github.com/futogabor/hq-releases/releases)** | **[Report an Issue](https://github.com/futogabor/hq-releases/issues)** | **[Buy Me a Coffee](https://buymeacoffee.com/gaborfuto)**
 
 <p align="center">
@@ -16,11 +16,14 @@ Track the software projects, accounts, and AI agents on your Mac.
   </a>
 </p>
 
-## [HQ 0.22.2](https://github.com/futogabor/hq-releases/releases/tag/v0.22.2) · December 13, 2026
+## [HQ 0.23.0](https://github.com/futogabor/hq-releases/releases/tag/v0.23.0) · December 19, 2026
 
 ### Fixed
 
-- Today's four summary tiles show their numbers again instead of a blurred block, and every Today card now sits on native Liquid Glass.
+- A wrong Cloudflare account now comes with a fix that works: the Wrangler profile that reaches the account, with `wrangler auth activate` to bind the folder to it (or `--profile <name>` for a single deploy), instead of `wrangler auth list`. When no profile on the Mac reaches it, HQ says so and how to sign one in.
+- The deploy guard lets `wrangler deploy --profile <name>` through when HQ has checked that the profile reaches the project's account.
+- HQ checks every Wrangler profile in its own folder, including profiles no project uses, and notes a profile still bound to a folder that no longer exists.
+- Agent instructions stop only what preflight lists in blockedActions, so a deploy-only problem such as a wrong Cloudflare account no longer stops agents from pushing.
 
 ## What HQ does
 
