@@ -5,6 +5,24 @@
     <description>New versions of HQ.</description>
     <language>en</language>
     <item>
+      <title>HQ 0.24.0</title>
+      <pubDate>Wed, 23 Dec 2026 15:49:12 GMT</pubDate>
+      <sparkle:version>33</sparkle:version>
+      <sparkle:shortVersionString>0.24.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>Changed</h3>
+<ul>
+<li>A command line login that looks wrong (Cloudflare, GitHub, Netlify, Supabase and the others) is now a warning with a fix. It never blocks a push or deploy. HQ cannot see a project&#x27;s own deploy token, so it was stopping work that would have gone through. Secret files in git, merge conflicts and a missing Worker file still stop.</li>
+<li>The push and deploy guard mentions a login that may not fit the command, then lets it run. It says nothing when the command brings its own token or a Wrangler profile HQ checked.</li>
+<li>Today and Accounts say &quot;Other account&quot; where they said &quot;Push blocked&quot; or &quot;Deploy blocked&quot;.</li>
+</ul>
+<h3>Fixed</h3>
+<ul>
+<li>The push check follows the project&#x27;s guard setting: with the guard on Warn or Off, agents are no longer told that a push or deploy is blocked.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/futogabor/hq-releases/releases/download/v0.24.0/HQ-0.24.0.zip" type="application/octet-stream" sparkle:edSignature="xf1Xnfk1gPmXCcsT5O/91zDeYRehh34/1N0AhPn48NAv7tmaoKiwRwd5mxj7E/jghwsorcYgIXKrYcg+KONKBQ==" length="22854443"/>
+    </item>
+    <item>
       <title>HQ 0.23.0</title>
       <pubDate>Sat, 19 Dec 2026 22:37:52 GMT</pubDate>
       <sparkle:version>32</sparkle:version>

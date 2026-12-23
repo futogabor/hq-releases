@@ -3,7 +3,7 @@
 Track the software projects, accounts, and AI agents on your Mac.
 
 - **[Overview & Download Page](https://futogabor.github.io/hq-releases/)** — screenshots, what HQ checks, privacy rules, and direct download
-- **[Download Latest (`HQ-0.23.0.zip`)](https://github.com/futogabor/hq-releases/releases/download/v0.23.0/HQ-0.23.0.zip)** — Build 32, 21.8 MB, Apple Silicon (M1+), macOS 15+, signed and notarized
+- **[Download Latest (`HQ-0.24.0.zip`)](https://github.com/futogabor/hq-releases/releases/download/v0.24.0/HQ-0.24.0.zip)** — Build 33, 21.8 MB, Apple Silicon (M1+), macOS 15+, signed and notarized
 - **[All Releases](https://github.com/futogabor/hq-releases/releases)** | **[Report an Issue](https://github.com/futogabor/hq-releases/issues)** | **[Buy Me a Coffee](https://buymeacoffee.com/gaborfuto)**
 
 <p align="center">
@@ -16,14 +16,17 @@ Track the software projects, accounts, and AI agents on your Mac.
   </a>
 </p>
 
-## [HQ 0.23.0](https://github.com/futogabor/hq-releases/releases/tag/v0.23.0) · December 19, 2026
+## [HQ 0.24.0](https://github.com/futogabor/hq-releases/releases/tag/v0.24.0) · December 23, 2026
+
+### Changed
+
+- A command line login that looks wrong (Cloudflare, GitHub, Netlify, Supabase and the others) is now a warning with a fix. It never blocks a push or deploy. HQ cannot see a project's own deploy token, so it was stopping work that would have gone through. Secret files in git, merge conflicts and a missing Worker file still stop.
+- The push and deploy guard mentions a login that may not fit the command, then lets it run. It says nothing when the command brings its own token or a Wrangler profile HQ checked.
+- Today and Accounts say "Other account" where they said "Push blocked" or "Deploy blocked".
 
 ### Fixed
 
-- A wrong Cloudflare account now comes with a fix that works: the Wrangler profile that reaches the account, with `wrangler auth activate` to bind the folder to it (or `--profile <name>` for a single deploy), instead of `wrangler auth list`. When no profile on the Mac reaches it, HQ says so and how to sign one in.
-- The deploy guard lets `wrangler deploy --profile <name>` through when HQ has checked that the profile reaches the project's account.
-- HQ checks every Wrangler profile in its own folder, including profiles no project uses, and notes a profile still bound to a folder that no longer exists.
-- Agent instructions stop only what preflight lists in blockedActions, so a deploy-only problem such as a wrong Cloudflare account no longer stops agents from pushing.
+- The push check follows the project's guard setting: with the guard on Warn or Off, agents are no longer told that a push or deploy is blocked.
 
 ## What HQ does
 
