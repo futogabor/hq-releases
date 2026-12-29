@@ -3,7 +3,7 @@
 Track the software projects, accounts, and AI agents on your Mac.
 
 - **[Overview & Download Page](https://futogabor.github.io/hq-releases/)** — screenshots, what HQ checks, privacy rules, and direct download
-- **[Download Latest (`HQ-0.24.0.zip`)](https://github.com/futogabor/hq-releases/releases/download/v0.24.0/HQ-0.24.0.zip)** — Build 33, 21.8 MB, Apple Silicon (M1+), macOS 15+, signed and notarized
+- **[Download Latest (`HQ-0.25.0.zip`)](https://github.com/futogabor/hq-releases/releases/download/v0.25.0/HQ-0.25.0.zip)** — Build 34, 22.0 MB, Apple Silicon (M1+), macOS 15+, signed and notarized
 - **[All Releases](https://github.com/futogabor/hq-releases/releases)** | **[Report an Issue](https://github.com/futogabor/hq-releases/issues)** | **[Buy Me a Coffee](https://buymeacoffee.com/gaborfuto)**
 
 <p align="center">
@@ -16,17 +16,22 @@ Track the software projects, accounts, and AI agents on your Mac.
   </a>
 </p>
 
-## [HQ 0.24.0](https://github.com/futogabor/hq-releases/releases/tag/v0.24.0) · December 23, 2026
+## [HQ 0.25.0](https://github.com/futogabor/hq-releases/releases/tag/v0.25.0) · December 29, 2026
+
+### Added
+
+- A project's Agent sessions card shows who is working on it now: every running session with its app, branch, worktree and how many subagents it has running. It updates every 30 seconds while you look at it.
+- An agent's brief names the other sessions running on the project, and how many subagents each has.
+- Agents hear when another one is on the same file: in the same folder in the last 30 minutes, or with changes in another worktree that are not merged. One line, once per file, and it never stops an edit. The Inbox shows the same overlaps. It comes with the session handoff hooks in Claude Code, Codex and Antigravity; press Set Up again in Agents > Connect to add it.
 
 ### Changed
 
-- A command line login that looks wrong (Cloudflare, GitHub, Netlify, Supabase and the others) is now a warning with a fix. It never blocks a push or deploy. HQ cannot see a project's own deploy token, so it was stopping work that would have gone through. Secret files in git, merge conflicts and a missing Worker file still stop.
-- The push and deploy guard mentions a login that may not fit the command, then lets it run. It says nothing when the command brings its own token or a Wrangler profile HQ checked.
-- Today and Accounts say "Other account" where they said "Push blocked" or "Deploy blocked".
+- Subagents count under the session that started them. They get no brief and are never asked for a report.
 
 ### Fixed
 
-- The push check follows the project's guard setting: with the guard on Warn or Off, agents are no longer told that a push or deploy is blocked.
+- A Codex session that started subagents could disappear from the logbook, with a subagent taking its place.
+- A session with many subagents no longer pushes other sessions out of the list, and a report no longer attaches to a subagent.
 
 ## What HQ does
 
@@ -35,7 +40,7 @@ HQ (Helios Query) is a native Mac app, command-line tool, and local MCP server t
 - **Push & deploy preflight:** Compares project configs (`wrangler.toml`, `firebase.json`, `supabase`, `vercel.json`, `gcloud`, AWS `sam`/`cdk`/`serverless`, `fly.toml`, `netlify.toml`, `doctl`, git remotes & SSH aliases) against your active CLI sessions and commit email before a push or deploy runs.
 - **Secret & vulnerability checks:** Flags `.env` and credential files in git or git history by filename only (never opening them), plus opt-in built-in OSV vulnerability checks across 17 lockfile formats (npm, pnpm, yarn, Bun, Python, Rust, Go, Swift, CocoaPods, Ruby, PHP, Dart) with CVE/advisory summaries, major-upgrade warnings, and `endoflife.date` runtime tracking.
 - **Multi-account CLI logins & renewals:** Shows active logins across 18+ platform CLIs (`gh`, `wrangler`, `supabase`, `firebase`, `vercel`, `aws`, `gcloud`, `flyctl`, `netlify`, `doctl`, and more), remembers which account owns each project across CLI switches without storing credentials, collapses global CLI mismatches into one provider-level alert with switch/isolation recipes, and tracks subscription renewals, RDAP domain expiry, and TLS certificate dates.
-- **Local MCP server, daily triage & push guard for AI agents:** Optional setup for **Claude Code**, **Codex**, **Cursor**, **Antigravity**, and **git 2.54+** with a compact MCP server (`Core` 9-tool mode including single-call `triage`, or `All` 29 tools), `hq today` CLI briefing, push/deploy guard hooks, and optional cross-agent session handoffs — without spending AI tokens on routine checks.
+- **Local MCP server, daily triage & push guard for AI agents:** Optional setup for **Claude Code**, **Codex**, **Cursor**, **Antigravity**, and **git 2.54+** with a compact MCP server (`Core` 9-tool mode including single-call `triage`, or `All` 29 tools), `hq today` CLI briefing, push/deploy guard hooks, and optional cross-agent session handoffs with a note when two agents change the same file — without spending AI tokens on routine checks.
 - **Disk map & safe cleanup:** Zoomable folder size map and a list of rebuildable build folders (`node_modules`, `DerivedData`, `.next`, `target`); moves git-ignored folders to the Trash only after you confirm and refuses any folder containing git worktrees or checkouts.
 
 ## Install
