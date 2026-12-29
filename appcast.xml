@@ -5,6 +5,18 @@
     <description>New versions of HQ.</description>
     <language>en</language>
     <item>
+      <title>HQ 0.25.1</title>
+      <pubDate>Tue, 29 Dec 2026 03:13:49 GMT</pubDate>
+      <sparkle:version>35</sparkle:version>
+      <sparkle:shortVersionString>0.25.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>Fixed</h3>
+<ul>
+<li>The Inbox no longer says that no agent worked in a worktree in the last 7 days when a subagent did.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/futogabor/hq-releases/releases/download/v0.25.1/HQ-0.25.1.zip" type="application/octet-stream" sparkle:edSignature="E4GBi7k6B8BIfrQPVW+buO4HSZesj47Kgep7Q5ckDgrnqIM+3Gf9r6Fq+s/oC/ZNPSGsCq6gPnbkuI5k0wGrAw==" length="23081914"/>
+    </item>
+    <item>
       <title>HQ 0.25.0</title>
       <pubDate>Tue, 29 Dec 2026 02:49:02 GMT</pubDate>
       <sparkle:version>34</sparkle:version>

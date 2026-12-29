@@ -63,7 +63,7 @@
           </span>
         </button>
 
-        <a class="btn btn-primary" data-download-link href="https://github.com/futogabor/hq-releases/releases/download/v0.25.0/HQ-0.25.0.zip">
+        <a class="btn btn-primary" data-download-link href="https://github.com/futogabor/hq-releases/releases/download/v0.25.1/HQ-0.25.1.zip">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
             <polyline points="7 10 12 15 17 10"/>
@@ -82,7 +82,7 @@
         <div class="hero-badge">
           <img class="hero-badge-icon theme-only-light" src="assets/icon-light.png" width="20" height="20" alt="">
           <img class="hero-badge-icon theme-only-dark" src="assets/icon-dark.png" width="20" height="20" alt="">
-          <span id="hero-release-badge">v0.25.0 · macOS 15+ · Apple Silicon · 22.0 MB</span>
+          <span id="hero-release-badge">v0.25.1 · macOS 15+ · Apple Silicon · 22.0 MB</span>
         </div>
 
         <h1>Track the software projects, accounts, and AI agents on your Mac.</h1>
@@ -92,13 +92,13 @@
         </p>
 
         <div class="hero-cta">
-          <a class="btn btn-primary btn-lg" data-download-link href="https://github.com/futogabor/hq-releases/releases/download/v0.25.0/HQ-0.25.0.zip">
+          <a class="btn btn-primary btn-lg" data-download-link href="https://github.com/futogabor/hq-releases/releases/download/v0.25.1/HQ-0.25.1.zip">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
               <polyline points="7 10 12 15 17 10"/>
               <line x1="12" y1="15" x2="12" y2="3"/>
             </svg>
-            Download HQ <span data-release-version>v0.25.0</span>
+            Download HQ <span data-release-version>v0.25.1</span>
           </a>
           <a class="btn btn-secondary btn-lg" href="#install">Install &amp; Release Notes</a>
         </div>
@@ -687,18 +687,18 @@
           <div class="install-box">
             <h3>Install</h3>
             <ol class="install-steps">
-              <li><strong>Download</strong> the latest <code data-release-title>HQ 0.25.0</code> zip archive below.</li>
+              <li><strong>Download</strong> the latest <code data-release-title>HQ 0.25.1</code> zip archive below.</li>
               <li><strong>Open the zip</strong> to unpack <code>HQ.app</code> and move it to your <strong>Applications</strong> folder.</li>
               <li><strong>Open HQ</strong> and walk through the 5-step Setup Guide.</li>
             </ol>
             <div style="display:flex; flex-wrap:wrap; gap:10px; margin-bottom:16px;">
-              <a class="btn btn-primary btn-lg" data-download-link href="https://github.com/futogabor/hq-releases/releases/download/v0.25.0/HQ-0.25.0.zip">
+              <a class="btn btn-primary btn-lg" data-download-link href="https://github.com/futogabor/hq-releases/releases/download/v0.25.1/HQ-0.25.1.zip">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
                   <polyline points="7 10 12 15 17 10"/>
                   <line x1="12" y1="15" x2="12" y2="3"/>
                 </svg>
-                Download <span data-release-title>HQ 0.25.0</span> (.zip)
+                Download <span data-release-title>HQ 0.25.1</span> (.zip)
               </a>
               <a class="btn btn-secondary btn-lg" href="https://github.com/futogabor/hq-releases/releases/latest">View on GitHub</a>
             </div>
@@ -709,24 +709,13 @@
 
           <div class="release-notes-box">
             <div class="release-notes-head">
-              <h3>Latest release: <span data-release-title>HQ 0.25.0</span></h3>
-              <span id="release-notes-meta" class="release-notes-meta">Dec 29, 2026 · Build 34 · 22.0 MB · macOS 15+</span>
+              <h3>Latest release: <span data-release-title>HQ 0.25.1</span></h3>
+              <span id="release-notes-meta" class="release-notes-meta">Dec 29, 2026 · Build 35 · 22.0 MB · macOS 15+</span>
             </div>
             <div id="release-notes-body" class="release-notes-body">
-<h3>Added</h3>
-<ul>
-<li>A project's Agent sessions card shows who is working on it now: every running session with its app, branch, worktree and how many subagents it has running. It updates every 30 seconds while you look at it.</li>
-<li>An agent's brief names the other sessions running on the project, and how many subagents each has.</li>
-<li>Agents hear when another one is on the same file: in the same folder in the last 30 minutes, or with changes in another worktree that are not merged. One line, once per file, and it never stops an edit. The Inbox shows the same overlaps. It comes with the session handoff hooks in Claude Code, Codex and Antigravity; press Set Up again in Agents &gt; Connect to add it.</li>
-</ul>
-<h3>Changed</h3>
-<ul>
-<li>Subagents count under the session that started them. They get no brief and are never asked for a report.</li>
-</ul>
 <h3>Fixed</h3>
 <ul>
-<li>A Codex session that started subagents could disappear from the logbook, with a subagent taking its place.</li>
-<li>A session with many subagents no longer pushes other sessions out of the list, and a report no longer attaches to a subagent.</li>
+<li>The Inbox no longer says that no agent worked in a worktree in the last 7 days when a subagent did.</li>
 </ul>
             </div>
             <div class="release-notes-foot">
@@ -813,7 +802,7 @@
       </div>
 
       <nav class="footer-links" aria-label="Footer">
-        <a data-download-link href="https://github.com/futogabor/hq-releases/releases/download/v0.25.0/HQ-0.25.0.zip">Download latest</a>
+        <a data-download-link href="https://github.com/futogabor/hq-releases/releases/download/v0.25.1/HQ-0.25.1.zip">Download latest</a>
         <a href="https://github.com/futogabor/hq-releases/releases">Releases</a>
         <a href="https://github.com/futogabor/hq-releases/issues">Feedback &amp; Issues</a>
         <a href="https://buymeacoffee.com/gaborfuto" rel="noopener">Buy Me a Coffee</a>

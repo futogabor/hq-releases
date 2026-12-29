@@ -3,7 +3,7 @@
 Track the software projects, accounts, and AI agents on your Mac.
 
 - **[Overview & Download Page](https://futogabor.github.io/hq-releases/)** — screenshots, what HQ checks, privacy rules, and direct download
-- **[Download Latest (`HQ-0.25.0.zip`)](https://github.com/futogabor/hq-releases/releases/download/v0.25.0/HQ-0.25.0.zip)** — Build 34, 22.0 MB, Apple Silicon (M1+), macOS 15+, signed and notarized
+- **[Download Latest (`HQ-0.25.1.zip`)](https://github.com/futogabor/hq-releases/releases/download/v0.25.1/HQ-0.25.1.zip)** — Build 35, 22.0 MB, Apple Silicon (M1+), macOS 15+, signed and notarized
 - **[All Releases](https://github.com/futogabor/hq-releases/releases)** | **[Report an Issue](https://github.com/futogabor/hq-releases/issues)** | **[Buy Me a Coffee](https://buymeacoffee.com/gaborfuto)**
 
 <p align="center">
@@ -16,22 +16,11 @@ Track the software projects, accounts, and AI agents on your Mac.
   </a>
 </p>
 
-## [HQ 0.25.0](https://github.com/futogabor/hq-releases/releases/tag/v0.25.0) · December 29, 2026
-
-### Added
-
-- A project's Agent sessions card shows who is working on it now: every running session with its app, branch, worktree and how many subagents it has running. It updates every 30 seconds while you look at it.
-- An agent's brief names the other sessions running on the project, and how many subagents each has.
-- Agents hear when another one is on the same file: in the same folder in the last 30 minutes, or with changes in another worktree that are not merged. One line, once per file, and it never stops an edit. The Inbox shows the same overlaps. It comes with the session handoff hooks in Claude Code, Codex and Antigravity; press Set Up again in Agents > Connect to add it.
-
-### Changed
-
-- Subagents count under the session that started them. They get no brief and are never asked for a report.
+## [HQ 0.25.1](https://github.com/futogabor/hq-releases/releases/tag/v0.25.1) · December 29, 2026
 
 ### Fixed
 
-- A Codex session that started subagents could disappear from the logbook, with a subagent taking its place.
-- A session with many subagents no longer pushes other sessions out of the list, and a report no longer attaches to a subagent.
+- The Inbox no longer says that no agent worked in a worktree in the last 7 days when a subagent did.
 
 ## What HQ does
 
